@@ -25,8 +25,13 @@ public abstract class Djur {
             vikt = nyVikt;
             System.out.println("Vikt är ändrad till: " +vikt);
         } else {
-            System.out.println("Kan inte sätta vikten till "+ nyVikt +"kg. Vikten är fortfarande " +vikt +" kg.");
+            System.out.println("Kan inte sätta vikten till "+ nyVikt +" kg. Vikten är fortfarande " +vikt +" kg.");
         }
     }
+
+    public abstract String sort();
+    public abstract String late();
+    public abstract String skotselBehov();
+
 
 }
