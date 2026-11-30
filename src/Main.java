@@ -5,7 +5,11 @@ public class Main {
     Djur ludde = new Hund("Ludde", 4.2);
     Djur misse = new Katt("Misse", 2.4);
 
-    System.out.println(ludde.getNamn()+" ("+ludde.sort()+") "+ludde.late()+" och väger "+ludde.getVikt()+" kg");
-    System.out.println(misse.getNamn()+" ("+misse.sort()+") "+misse.late()+" och väger "+misse.getVikt()+" kg");
+    visaDjur(ludde);
+    visaDjur(misse);
+    }
+public static void visaDjur(Djur djur){
+    System.out.println(djur.getNamn()+" ("+djur.sort()+") "+djur.late()+" och väger "+djur.getVikt()+" kg");
 
-    }}
+}
+}
