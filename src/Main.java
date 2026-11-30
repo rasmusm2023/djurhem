@@ -7,6 +7,8 @@ public class Main {
 
     visaDjur(ludde);
     visaDjur(misse);
+    ludde.setVikt(0);
+    System.out.println("Antal djur på hemmet: "+Djur.getAntalDjur());
     }
 public static void visaDjur(Djur djur){
     System.out.println(djur.getNamn()+" ("+djur.sort()+") "+djur.late()+" och väger "+djur.getVikt()+" kg");
