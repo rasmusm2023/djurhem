@@ -5,8 +5,11 @@ public class Main {
     Djur ludde = new Hund("Ludde", 4.2);
     Djur misse = new Katt("Misse", 2.4);
 
-    visaDjur(ludde);
-    visaDjur(misse);
+    Djur[] allaDjur = {ludde, misse};
+    for (Djur djur : allaDjur){
+        visaDjur(djur);
+    }
+
     ludde.setVikt(0);
     System.out.println("Antal djur på hemmet: "+Djur.getAntalDjur());
     }
