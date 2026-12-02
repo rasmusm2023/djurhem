@@ -15,7 +15,7 @@ public class Main {
     System.out.println("Antal djur på hemmet: "+Djur.getAntalDjur());
     }
 public static void visaDjur(Djur djur){
-    System.out.println(djur.getNamn()+" ("+djur.sort()+") "+djur.late()+", väger "+djur.getVikt()+" kg och behöver ");
+    System.out.println(djur.getNamn()+" ("+djur.sort()+") "+djur.late()+", väger "+djur.getVikt()+" kg och behöver "+djur.skotselBehov());
 
 }
 }
